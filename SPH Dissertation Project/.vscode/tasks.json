@@ -1,0 +1,27 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build with g++ and Eigen",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-v",
+                "-O3",
+                "-march=native",
+                "-fopenmp",
+                "-I",
+                "C:/Users/samwh/OneDrive/Documents/SPH Dissertation Project/eigen-3.4.0",
+                "-std=c++17",
+                "${file}",
+                "-o",
+                "${fileDirname}/${fileBasenameNoExtension}"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}
